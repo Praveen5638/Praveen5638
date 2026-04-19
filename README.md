@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/praveen-singh-463231309/">
     <img src="https://img.shields.io/badge/LinkedIn-Praveen%20Singh-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="mailto:dsvm.praveen.8757@gmail.com">
+  <a href="mailto:jdsvm.praveen.8757@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
   </a>
 </p>
@@ -81,7 +81,7 @@ A smart platform that connects **students with local room owners**, making accom
 ## 📫 Connect With Me
 
 - 💼 LinkedIn: https://www.linkedin.com/in/praveen-singh-463231309/  
-- 📧 Email: dsvm.praveen.8757@gmail.com  
+- 📧 Email: jdsvm.praveen.8757@gmail.com  
 - 🐙 GitHub: https://github.com/Praveen5638  
 
 ---
