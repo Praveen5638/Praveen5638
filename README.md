@@ -1,95 +1,93 @@
-<h1 align="center">Hey 👋, I'm Praveen Singh</h1>
-
-<h3 align="center">
-🚀 2nd Year CSE Student | 💻 Full Stack Developer | 🧠 Real-World Problem Solver
-</h3>
+<h1 align="center">Hi 👋, I'm Praveen Singh</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/praveen-singh-463231309/">
-    <img src="https://img.shields.io/badge/LinkedIn-Praveen%20Singh-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:jdsvm.praveen.8757@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Praveen5638&label=Profile%20Views&color=0e75b6&style=flat" />
+🚀 Aspiring Software Engineer | 💻 Full Stack Developer | 🎯 Open to Internships
 </p>
 
 ---
 
-## 🚀 About Me
+## 🧠 About Me
 
-- 🎓 B.Tech CSE (2nd Year) @ United Institute of Technology, Prayagraj  
-- 💻 Passionate about **Full Stack Development**  
-- 🧠 Focused on solving **real-world problems through tech**  
-- ⚙️ Exploring **Backend + API Integration + AI tools**  
-- 🔐 Completed internship in **Ethical Hacking**  
-- 🎯 Actively looking for **Internship Opportunities**  
-
----
-
-## 🌟 Featured Project
-
-### 🏠 Prayagraj Rooms & Homes
-
-A smart platform that connects **students with local room owners**, making accommodation search simple and organized.
-
-🔹 **Key Features:**
-- 👤 User-friendly interface for students  
-- 🏠 Room listing system for owners  
-- 🗺️ Integrated OpenStreetMap for location view  
-- ⚙️ Backend powered with PHP & SQL  
-- 🌐 Fully functional real-world platform  
-
-🔗 **Live Website:** http://prayagrajrooms.in  
+🎓 B.Tech CSE (2nd Year) — United Institute of Technology, Prayagraj
+💻 I build real-world full stack applications
+⚙️ Strong interest in backend, APIs & scalable systems
+🔐 Completed internship in Ethical Hacking
+🎯 Actively seeking Software Development Internship
 
 ---
 
-## 🧠 What I Do
+## 🚀 What I Bring
 
-- 🌐 Build real-world full-stack applications  
-- 🔗 Work with APIs and backend systems  
-- ⚙️ Develop scalable and user-focused solutions  
-- 🤖 Use AI tools to enhance development workflow  
+✔ Ability to build complete end-to-end applications
+✔ Strong problem-solving mindset
+✔ Hands-on experience with real-world projects
+✔ Fast learner & adaptable to new technologies
+
+---
+
+## 🌟 Projects
+
+### 🏠 Prayagraj Rooms Platform
+
+A full-stack accommodation platform for students
+
+* User + Owner + Admin dashboards
+* Real-time data handling
+* Clean UI & structured backend
+
+🔗 Live: http://prayagrajrooms.in
+
+---
+
+### 🌾 FPO Urban Food Platform
+
+A system connecting farmers directly with urban communities
+
+* Bulk ordering system
+* Eliminates middlemen
+* Real-world impact focused
+
+---
+
+### 🎓 CertVerify
+
+Secure certificate generation & verification platform
+
+* QR-based validation
+* UUID authentication
+* Fraud prevention system
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages
-`HTML` `CSS` `JavaScript` `PHP` `SQL` `Python` `C++`
+**Languages:**
+HTML • CSS • JavaScript • Python • C++ • SQL
 
-### ⚙️ Tools & Technologies
-`Firebase` `OpenStreetMap API` `Git` `GitHub` `Netlify`
+**Tools & Technologies:**
+Firebase • Git • GitHub • Netlify • REST APIs
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Praveen5638&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Praveen5638&layout=compact&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api?username=Praveen5638&show_icons=true&theme=tokyonight" />
 </p>
 
 ---
 
-## 📫 Connect With Me
+## 📫 Connect
 
-- 💼 LinkedIn: https://www.linkedin.com/in/praveen-singh-463231309/  
-- 📧 Email: jdsvm.praveen.8757@gmail.com  
-- 🐙 GitHub: https://github.com/Praveen5638  
-
----
-
-## ⚡ Developer Mindset
-
-> “I focus on building solutions that solve real problems, not just writing code.”
+📧 Email: [jdsvm.praveen.8757@gmail.com](mailto:jdsvm.praveen.8757@gmail.com)
+💼 LinkedIn: https://www.linkedin.com/in/praveen-singh-463231309/
 
 ---
 
-⭐ *If you like my work, consider giving a star to my repositories!*
+## ⚡ Mindset
+
+> I build projects that solve real-world problems, not just for practice.
+
+---
+
+⭐ If you find my work interesting, feel free to connect!
